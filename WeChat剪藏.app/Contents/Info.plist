@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>微信剪藏</string>
+	<key>CFBundleExecutable</key>
+	<string>WeChat剪藏</string>
+	<key>CFBundleIconFile</key>
+	<string>clipper</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.wechat.clipper</string>
+	<key>CFBundleName</key>
+	<string>微信剪藏</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSUIElement</key>
+	<true/>
+</dict>
+</plist>

@@ -1,0 +1,3 @@
+display_name: 微信收藏剪藏
+short_description: 将 Mac 微信收藏保存到 Obsidian 待处理收件箱，供 WorkBuddy 后续整理。
+default_prompt: 把当前微信收藏保存到 Obsidian 待处理。

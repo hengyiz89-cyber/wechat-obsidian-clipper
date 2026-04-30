@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# WorkBuddy
+.workbuddy/
+
+# Obsidian vault (user data)
+/Users/zhanghengyi/My Ai+/*

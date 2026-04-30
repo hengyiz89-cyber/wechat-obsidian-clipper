@@ -1,0 +1,10 @@
+#!/bin/bash
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+APP_DIR="$(cd "$SCRIPT_DIR/../../.." && pwd)"
+PY_SCRIPT="$APP_DIR/scripts/save_current_wechat_favorite.py"
+RESULT=$(python3 "$PY_SCRIPT" --from-clipboard 2>&1)
+if [[ $? -eq 0 ]]; then
+    osascript -e "display dialog \"✅ $RESULT\" buttons {\"确定\"} default button 1 with icon note"
+else
+    osascript -e "display dialog \"❌ 失败\n$RESULT\" buttons {\"确定\"} default button 1 with icon stop"
+fi
